@@ -3,7 +3,8 @@
 
 
 ## Organization/Leader
-1. Co-Organizer. Oct 24, 2025. CAES Research Symposium. New Haven, CT, USA 
+1. Co-Organizer. 2026 Fall. Microbial Ecology & Evolution Supergroup Meetings. New York University. New York, NY, USA.
+2. Co-Organizer. Oct 24, 2025. CAES Research Symposium. New Haven, CT, USA 
 1. Co-Organizer. May 2, 2025. CAES Professional Development Workshop. New Haven, CT, USA. 
 1. Co-Chair. Mar 22, 2025. MIT Microbiome Symposium, Cambridge, MA, USA. 
 1. Co-Organizer, Synthetic Microbiome of the Environment Symposium (2021–2022) – webinar series. 
@@ -46,6 +47,7 @@
 
 
 ## Other Meeting Activities
+> 1. Dec 9, 2026. Rutgers University, New Brunswick, USA. (In person talk) 
 > 1. Mar 28, 2026. Pioneer Valley Microbiology Symposium. Amherst, MA, USA. (Attendee)
 > 1. Mar 3, 2026. University of California Berkeley, CA, USA. (Virtual talk)
 > 1. Jan 30, 2026. Yale University, CT, USA. (Virtual talk)
@@ -57,7 +59,7 @@
 > 1. Aug 10, 2025. University of California Irvine, CA, USA. (Virtual talk)
 > 1. Apr 10, 2025. Nanopore Biotech. WYMM Tour Meeting. Cambridge, MA, USA. (Attendee)
 > 1. Mar 30, 2025. Western Connecticut State University, CT, USA. (Virtual talk)
-> 1. Sep 19, 2024. University of Delaware, DE, USA. (Talk in person) 
+> 1. Sep 19, 2024. University of Delaware, DE, USA. (In person talk) 
 > 1. Mar 12–14, 2024. The CMI International Microbiome Meeting. San Diego, CA, USA. (Attendee)
 > 1. May 15, 2023. Harvard Chan Microbiome in Public Health Center / HCMPH Symposium. Boston, MA, USA. (Attendee)
 > 1. May 14, 2023. Michigan State University, MI, USA. (Virtual talk)

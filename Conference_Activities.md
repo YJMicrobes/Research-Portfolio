@@ -1,16 +1,6 @@
 # Conference Activities
 > Jing Yuan, Ph.D.
 
-
-## Organization/Leader
-1. Co-Organizer. 2026 Fall. Microbial Ecology & Evolution Supergroup Meetings. New York University. New York, NY, USA.
-2. Co-Organizer. Oct 24, 2025. CAES Research Symposium. New Haven, CT, USA 
-1. Co-Organizer. May 2, 2025. CAES Professional Development Workshop. New Haven, CT, USA. 
-1. Co-Chair. Mar 22, 2025. MIT Microbiome Symposium, Cambridge, MA, USA. 
-1. Co-Organizer, Synthetic Microbiome of the Environment Symposium (2021–2022) – webinar series. 
-1. Discussion Leader. Jul 12-13, 2025. Gordon Research Seminar on Applied & Environmental Microbiology. Session: “Microbes as Ecosystem Engineers in Ecosystem Function.” South Hadley, MA, USA.
-
-
 ## Conference Talks
 1. Jan 28, 2026. ASM CT Valley branch Meeting. “Nanopore Adaptive Sequencing Recovers Full Bacterial Genomes from the Environment-Reshaped Mosquito Microbiome”. New Haven, CT, USA. 
 1. Jun 19-23, 2025. ASM Microbe. “Nanopore Adaptive Sequencing Recovers Full Bacterial Genomes from the Mosquito Microbiome” (Rapid Fire). Los Angeles, CA, USA. 
@@ -19,7 +9,6 @@
 1. Nov 10-13, 2019. International Annual Meeting of the American Society of Agronomy, Crop Science Society of America, and Soil Science Society of America (ASA–CSSA–SSSA). “A Potential Coupling Network Between Dechlorinators and Methanogens in Anaerobic Systems”. San Antonio, TX, USA. 
 1. Sep 12-14, 2019. ZJU-UCD Joint International Symposium on Soil-Plant-Microbe Interactions. "Computational Associations Between Dechlorination and Methanogenesis based on Meta-analysis and Thermodynamic Modeling". Hangzhou, China. 
 1. Nov 26-Dec 1, 2017. Joint Conference of the Ecological Society of Australia and the New Zealand Ecological Society (EcoTas). “Acetate Indicates Patterns of Methane Production and Methanogen Dynamics under Different Fertilizer Conditions in Paddy Soil”. Hunter Valley, NSW, Australia.
-
 
 ## Posters
 1. Apr 24, 2026. ASM CT Valley Branch Meeting. “Thresholds Within a Soil Moisture Gradient Drive Abrupt Transitions in Microbial Community Structure Resulting in Distinct Carbon Utilization Patterns”. Brown University, RI, USA. 
@@ -37,14 +26,12 @@
 1. Sep 13-15, 2022. International Phytobiomes Conference. “Functional Traits from Forest Microbiome Associated with Soil Organic Matter Against Warming and Drought”. Denver, CO, USA. 
 1. Apr 27-28, 2023. Front Range Microbiome Symposium. "Climate Change-Mediated Changes in Soil Microbiome Impact Soil Organic Carbon at Boreal-Temperate Forest Ecotones". Fort Collins, CO, USA.
 
-
 ## Attended Workshops
 1. Mar 5, 2026. JGI Integrating Experimentation with Data. “Single-Cell Genomics" & "Synthetic Microbial Community Workshops”. Seattle, WA, USA. 
 1. Dec 17-19, 2024. UConn SLURM/SchedMD HPC Training. Hartford, CT, USA. 
 1. Mar-May, 2024. MIT Kaufman Teaching Certificate Workshop. Cambridge, MA, USA. 
 1. Jul 1-30, 2020. Comparative Genomics Training Workshop. Hanghzou, China. 
 1. Jun 7-16, 2015. International Graduate Sumer School in Bioinformatics & Biostatistics. Instructor: Dr. Yu Shyr (Vanderbilt University). Shanghai, China.
-
 
 ## Other Meeting Activities
 > 1. Dec 9, 2026. Rutgers University, New Brunswick, USA. (In person talk) 
@@ -69,5 +56,13 @@
 > 1. Apr 15, 2022. Front Range Microbiome Symposium. Fort Collins, CO, USA. (Attendee)
 > 1. Feb 23-24, 2022. 28th Annual Front Range Student Ecology Symposium. Fort Collins, CO, USA. (Attendee)
 > 1. Jan 16-Feb 2, 2020. International Investigation of Marine Ecology. Darwin & Perth, Australia. (Attendee)
+
+## Organization/Leader
+1. Co-Organizer. 2026 Fall. Microbial Ecology & Evolution Supergroup Meetings. New York University. New York, NY, USA.
+2. Co-Organizer. Oct 24, 2025. CAES Research Symposium. New Haven, CT, USA 
+1. Co-Organizer. May 2, 2025. CAES Professional Development Workshop. New Haven, CT, USA. 
+1. Co-Chair. Mar 22, 2025. MIT Microbiome Symposium, Cambridge, MA, USA. 
+1. Co-Organizer, Synthetic Microbiome of the Environment Symposium (2021–2022) – webinar series. 
+1. Discussion Leader. Jul 12-13, 2025. Gordon Research Seminar on Applied & Environmental Microbiology. Session: “Microbes as Ecosystem Engineers in Ecosystem Function.” South Hadley, MA, USA.
 
 
